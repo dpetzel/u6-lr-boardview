@@ -1,0 +1,27 @@
+# KiCad local state / caches
+.history/
+*.lck
+~*
+*-backups/
+_autosave-*
+fp-info-cache
+*.kicad_prl
+*.bak
+*.bak-*
+
+# Generated boardview (built by CI)
+_site/
+boardview/*.html
+boardview/*.brd
+
+__pycache__/
+.venv/
+venv/
+
+# PRIVATE: never publish (unmasked photos, other people's PDFs, device data, stock numbers)
+photos/
+images/
+datasheets/
+flash-backup/
+tools/
+*-private.*

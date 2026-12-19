@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "U6-LR") (type "KiCad") (uri "${KIPRJMOD}/U6-LR.pretty") (options "") (descr "U6-LR custom footprints"))
+)

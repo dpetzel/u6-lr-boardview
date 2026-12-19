@@ -1,0 +1,198 @@
+(footprint "LITAI_PT-020647-1_20x20_2x6_P3.2mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Li Tai PT-020647-1 PoE transformer, 20x20mm, 2x6 gull-wing. DIMENSIONS INFERRED from photo, pitch ~3.2mm ( pad size, lead span, pin numbering) - verify before fabrication")
+	(tags "transformer PoE flyback")
+	(property "Reference" "REF**"
+		(at 0 -12.5 0)
+		(layer "F.SilkS")
+		(uuid "3116abec-3475-49c2-b5ac-58e732bf7d04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PT-020647-1"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "daf31c56-4b8f-42a2-90ca-abbe0345c04d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b2c21e2-6a10-4fa8-9122-3c392bc3033f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5564cf3a-4701-47f1-a076-250f7238286b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.1 -8.5)
+		(end -10.1 8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "83c24bd3-d09b-4e5e-9779-5eda34c8b294")
+	)
+	(fp_line
+		(start 10.1 -8.5)
+		(end 10.1 8.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e3f2dcab-6196-4d31-aa13-92b5c35bffac")
+	)
+	(fp_rect
+		(start -11.85 -11.85)
+		(end 11.85 11.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "80b80b84-d2fb-4307-8a46-9bdc7c8474e7")
+	)
+	(fp_line
+		(start -10 -10)
+		(end 10 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ce2d9673-ec61-4037-a5ec-32d87f1a62ff")
+	)
+	(fp_line
+		(start -10 10)
+		(end -10 -10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dae5a5e0-3ae4-42fd-b75e-8213ef03be6c")
+	)
+	(fp_line
+		(start 10 -10)
+		(end 10 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d69e1b30-8e0c-4e7c-960c-bba490fa98a5")
+	)
+	(fp_line
+		(start 10 10)
+		(end -10 10)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "75166ad8-99c9-46e0-ba1d-c5ed27b7cb04")
+	)
+	(pad "1" smd rect
+		(at -8 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "15673726-1415-45a3-b2f1-289afcfa95a0")
+	)
+	(pad "2" smd rect
+		(at -4.8 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1e6cf1d8-8246-4283-9565-083908f29ac5")
+	)
+	(pad "3" smd rect
+		(at -1.6 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "df5bf85a-0796-4991-a514-f8be2b3e965e")
+	)
+	(pad "4" smd rect
+		(at 1.6 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b659697b-1829-4f2b-90ca-395001c6bb8e")
+	)
+	(pad "5" smd rect
+		(at 4.8 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4b8cbdad-907f-434b-bd76-32436863fe1b")
+	)
+	(pad "6" smd rect
+		(at 8 10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "692221c0-d761-43dc-a2e5-8fd6c3942d6d")
+	)
+	(pad "7" smd rect
+		(at 8 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "29b47ad0-005e-4726-9f03-6b3c215e7386")
+	)
+	(pad "8" smd rect
+		(at 4.8 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a77ded2a-c5ce-43cd-a7e7-d2702490bda1")
+	)
+	(pad "9" smd rect
+		(at 1.6 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b0e1dbae-8280-4cd6-9e06-3cefaab34382")
+	)
+	(pad "10" smd rect
+		(at -1.6 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5c6eaa8c-4d10-43a0-8cdf-5e4c552356fb")
+	)
+	(pad "11" smd rect
+		(at -4.8 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "dd364619-b929-46a8-9a2d-37e79496f5bf")
+	)
+	(pad "12" smd rect
+		(at -8 -10.3)
+		(size 1.6 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9f02a421-5c34-4ac6-b57a-9edb06972f19")
+	)
+	(embedded_fonts no)
+)

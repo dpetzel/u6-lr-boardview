@@ -1,0 +1,20 @@
+# Boardview settings for dpetzel/kicad-boardview
+title = "Ubiquiti U6-LR"
+repo = "https://github.com/dpetzel/u6-lr-boardview"
+photo = true
+intro = """An unofficial KiCad reconstruction of the Ubiquiti U6-LR access point board (part placement, part identification, nets
+traced from real boards), one per board version. The version is printed on the board near the bottom edge: <code>11-01078-02</code> or
+<code>11-01078-01</code>. The main difference is the PoE power section."""
+
+[[board]]
+pcb = "U6-LR.kicad_pcb"
+id = "11-01078-02"
+
+[[board]]
+pcb = "11-01078-01.kicad_pcb"
+id = "11-01078-01"
+
+# Disclaimer shown in the viewer (and on the landing page)
+[notice]
+maker = "Ubiquiti Inc."
+trademark = "Ubiquiti"
