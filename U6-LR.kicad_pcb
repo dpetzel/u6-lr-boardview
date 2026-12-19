@@ -47566,7 +47566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/datasheets/KSCE050N15BR_SOP-8_KW.pdf"
+		(property "Datasheet" "https://www.kingwell-tw.com.tw/fileauth.php?filename=KSCE050N15BR_SOP-8_KW.pdf&file=upload/category/174557242417.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
